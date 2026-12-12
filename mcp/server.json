@@ -4,7 +4,21 @@
   "title": "Feedkeeping",
   "description": "Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks.",
   "websiteUrl": "https://feedkeeping.com/ai-agents",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "icons": [
+    {
+      "src": "https://feedkeeping.com/apple-icon",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/supermalf/feedkeeping-examples",
+    "source": "github",
+    "id": "1494256889"
+  },
   "remotes": [
     {
       "type": "streamable-http",
