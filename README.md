@@ -44,6 +44,12 @@ claude mcp add --transport http feedkeeping https://feedkeeping.com/mcp \
 }
 ```
 
+**As a plugin:** this repo is also a ready-made plugin that points at the hosted server and signs in with OAuth, so no key is needed.
+
+- Cursor: `.cursor-plugin/plugin.json` + `mcp.json`. To try it locally, clone the repo into `~/.cursor/plugins/local/feedkeeping`.
+- Claude Code: `/plugin install feedkeeping --marketplace supermalf/feedkeeping-examples` (`.claude-plugin/`).
+- Gemini CLI: `gemini extensions install https://github.com/supermalf/feedkeeping-examples` (uses `gemini-extension.json` and `GEMINI.md`).
+
 Tools: `list_brands`, `get_posts`, `get_comments`, `get_insights`, `best_time`, `list_waiting`, `draft_post`, `publish_post`, `reply_to_comment`, `cancel_post`.
 
 Then ask, for example: *"Post this week's episode clip to TikTok and YouTube Shorts on Thursday at 6pm."* If the key needs approval, the post waits in the dashboard until you approve it.

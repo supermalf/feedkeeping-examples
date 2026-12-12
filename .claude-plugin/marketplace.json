@@ -1,0 +1,15 @@
+{
+  "name": "feedkeeping",
+  "description": "Feedkeeping: publish and schedule social media posts from your agent.",
+  "owner": {
+    "name": "Feedkeeping",
+    "email": "support@feedkeeping.com"
+  },
+  "plugins": [
+    {
+      "name": "feedkeeping",
+      "source": "./",
+      "description": "Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks through the Feedkeeping remote MCP server."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "feedkeeping",
+  "displayName": "Feedkeeping",
+  "version": "1.0.1",
+  "description": "Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks through the Feedkeeping remote MCP server (OAuth sign-in).",
+  "author": { "name": "Feedkeeping", "email": "support@feedkeeping.com" },
+  "homepage": "https://feedkeeping.com/ai-agents",
+  "repository": "https://github.com/supermalf/feedkeeping-examples",
+  "license": "MIT",
+  "logo": "assets/icon-400.png",
+  "keywords": ["social-media", "scheduling", "publishing", "tiktok", "instagram", "youtube", "mcp"],
+  "category": "integrations",
+  "tags": ["social-media", "mcp"],
+  "mcpServers": "./mcp.json"
+}
