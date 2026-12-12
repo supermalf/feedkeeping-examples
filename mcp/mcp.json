@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "feedkeeping": {
+      "url": "https://feedkeeping.com/mcp",
+      "headers": { "Authorization": "Bearer fk_live_..." }
+    }
+  }
+}

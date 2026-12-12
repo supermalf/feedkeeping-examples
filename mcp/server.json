@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.feedkeeping/feedkeeping",
+  "title": "Feedkeeping",
+  "description": "Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks.",
+  "websiteUrl": "https://feedkeeping.com/ai-agents",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://feedkeeping.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional 'Bearer <Feedkeeping API key>'. Without it, the client signs in with OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
