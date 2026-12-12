@@ -1,0 +1,12 @@
+{
+  "name": "feedkeeping",
+  "version": "1.0.1",
+  "description": "Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks.",
+  "mcpServers": {
+    "feedkeeping": {
+      "httpUrl": "https://feedkeeping.com/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
