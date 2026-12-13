@@ -1,5 +1,7 @@
 # Feedkeeping examples
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-supermalf-feedkeeping-examples-b654b5b3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-supermalf-feedkeeping-examples-b654b5b3)
+
 [Feedkeeping](https://feedkeeping.com) publishes video, images and text to TikTok, Instagram, YouTube, LinkedIn, X, Threads, Facebook, Bluesky, Pinterest, Reddit, Discord, Telegram, Mastodon, Dev.to and more with one API call, a dashboard, or your AI agent over MCP.
 
 This repo holds copy-paste examples for the REST API and the MCP server. The service itself is hosted at feedkeeping.com; there is nothing to install.
